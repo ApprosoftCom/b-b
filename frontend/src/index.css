@@ -1,0 +1,36 @@
+:root {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset boxed layout */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* Let MUI theme handle colors; keep this neutral as a fallback */
+body {
+    background-color: #ffffff;
+}
+
+/* Links inherit color from MUI; remove bright blue defaults */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
